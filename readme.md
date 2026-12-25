@@ -27,7 +27,7 @@ I build retail apps end to end, mainly in C#. They help shoppers preview their r
 | Project | What it does | Built with |
 | --- | --- | --- |
 | [Prześwit](https://przeswit.smart-code.online) | Shows the toughest climbs on a GPX or FIT route before you head out | React, TypeScript, MapLibre GL JS |
-| [BodyStack](https://bodystack.smart-code.online) ([code](https://github.com/krystianpetek/BodyStack)) | Brings meals from Fitatu and workouts from Suunto into one dashboard | .NET, PostgreSQL, SignalR, React |
+| [BodyStack](https://bodystack.smart-code.online) ([code](https://github.com/krystianpetek/BodyStack)) | Shows how much energy you eat and burn each day, and when you may run low on fuel in a race | .NET, PostgreSQL, SignalR, React |
 | [GarageGenius](https://github.com/krystianpetek/GarageGenius) | Lets customers book a repair online and the shop track each vehicle's history | ASP.NET Core, SQL Server, Angular |
 | [Personal Trainer](https://adrian-adamczyk.pl/) | Helps visitors choose a coaching plan and arrange a free consultation | Vue, TypeScript, Cloudflare |
 
